@@ -4,6 +4,6 @@ import { Button } from './button';
 describe('Button', () => {
   it('renders its label', () => {
     render(<Button>Click me</Button>);
-    expect(screen.getByRole('button', { name: 'Click me' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Something else' })).toBeTruthy();
   });
 });
